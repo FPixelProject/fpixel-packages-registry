@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "updated_at": "2026-12-20T22:49:14.841Z",
+  "packages": [
+    {
+      "id": "fpixel-minecraft-base",
+      "name": "FPixel Minecraft Base",
+      "type": "base",
+      "latest": "26.3.0",
+      "target_version": "26.3",
+      "description": "EULA-safe official Mojang manifest reference for Minecraft 26.3 with FPixel loader patch hooks. No Mojang binaries are distributed.",
+      "author": "FPixelProject",
+      "dependencies": [],
+      "sha256": "fb9d5f53dce6d83509e5c77cb7a0956ecd773b30f4f304569058d501f9c3f52a",
+      "mojang_manifest": {
+        "version_id": "26.3",
+        "manifest_url": "https://piston-meta.mojang.com/mc/game/version_manifest_v2.json",
+        "patch_hooks": [
+          "fpixel-package-loader:pre-launch",
+          "fpixel-package-loader:lua-runtime"
+        ]
+      },
+      "updated_at": "2026-12-20T22:49:14.792Z"
+    },
+    {
+      "id": "fpixel-package-loader",
+      "name": "FPixel Package Loader",
+      "type": "loader",
+      "latest": "0.1.0",
+      "target_version": "26.3",
+      "description": "FPixel runtime loader and Lua mod patcher applied locally on top of the official Minecraft 26.3 base package.",
+      "author": "FPixelProject",
+      "dependencies": [
+        "fpixel-minecraft-base"
+      ],
+      "sha256": "61cf6fc76975894dd45956c782ee589b7c27b7b06e2f8a8a8db1f149cac4d8e5",
+      "entrypoint": "loader/bootstrap.lua",
+      "updated_at": "2026-12-20T22:49:14.841Z"
+    }
+  ]
+}

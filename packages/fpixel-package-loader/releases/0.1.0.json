@@ -1,0 +1,12 @@
+{
+  "id": "fpixel-package-loader",
+  "version": "0.1.0",
+  "type": "loader",
+  "target_version": "26.3",
+  "sha256": "61cf6fc76975894dd45956c782ee589b7c27b7b06e2f8a8a8db1f149cac4d8e5",
+  "dependencies": [
+    "fpixel-minecraft-base"
+  ],
+  "entrypoint": "loader/bootstrap.lua",
+  "published_at": "2026-12-20T22:49:14.841Z"
+}

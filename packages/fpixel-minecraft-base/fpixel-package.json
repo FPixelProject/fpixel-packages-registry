@@ -1,0 +1,19 @@
+{
+  "id": "fpixel-minecraft-base",
+  "name": "FPixel Minecraft Base",
+  "type": "base",
+  "version": "26.3.0",
+  "target_version": "26.3",
+  "description": "EULA-safe official Mojang manifest reference for Minecraft 26.3 with FPixel loader patch hooks. No Mojang binaries are distributed.",
+  "author": "FPixelProject",
+  "license": "Proprietary-Reference",
+  "dependencies": [],
+  "mojang_manifest": {
+    "version_id": "26.3",
+    "manifest_url": "https://piston-meta.mojang.com/mc/game/version_manifest_v2.json",
+    "patch_hooks": [
+      "fpixel-package-loader:pre-launch",
+      "fpixel-package-loader:lua-runtime"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "fpixel-package-loader",
+  "name": "FPixel Package Loader",
+  "type": "loader",
+  "version": "0.1.0",
+  "target_version": "26.3",
+  "description": "FPixel runtime loader and Lua mod patcher applied locally on top of the official Minecraft 26.3 base package.",
+  "author": "FPixelProject",
+  "license": "MIT",
+  "dependencies": [
+    "fpixel-minecraft-base"
+  ],
+  "entrypoint": "loader/bootstrap.lua"
+}
