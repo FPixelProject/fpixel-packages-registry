@@ -1,0 +1,17 @@
+{
+  "id": "villager-news",
+  "name": "Villager News",
+  "type": "mod",
+  "scope": "world",
+  "version": "1.0.0",
+  "target_version": "26.3",
+  "description": "FPixel v3 Lua port of the Villager News Bedrock addon — featuring Villager #4, #9, #48, and #14 with breaking news broadcasts, weather reports, morning bulletins, villager reporter dialogue, and /villagernews commands.",
+  "author": "jayverrijt",
+  "author_url": "https://github.com/jayverrijt",
+  "license": "MIT",
+  "dependencies": [
+    "fpixel-minecraft-base",
+    "fpixel-package-loader"
+  ],
+  "entrypoint": "scripts/villager_news.lua"
+}

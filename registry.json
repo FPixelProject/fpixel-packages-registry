@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-25T12:20:00.000Z",
+  "updated_at": "2026-12-25T12:30:00.000Z",
   "packages": [
     {
       "id": "fpixel-launcher",
@@ -66,9 +66,29 @@
       "updated_at": "2026-12-25T12:20:00.000Z"
     },
     {
+      "id": "villager-news",
+      "name": "Villager News",
+      "type": "mod",
+      "scope": "world",
+      "latest": "1.0.0",
+      "target_version": "26.3",
+      "description": "FPixel v3 Lua port of the Villager News Bedrock addon — featuring Villager #4, #9, #48, and #14 with breaking news broadcasts, weather reports, morning bulletins, villager reporter dialogue, and /villagernews commands.",
+      "author": "jayverrijt",
+      "author_url": "https://github.com/jayverrijt",
+      "dependencies": [
+        "fpixel-minecraft-base",
+        "fpixel-package-loader"
+      ],
+      "sha256": "eacbf57ffbc8d7c9c8a0d4d82ae4e9c302a1930c61938906d10ed7bb19c22d83",
+      "entrypoint": "scripts/villager_news.lua",
+      "download_url": "https://raw.githubusercontent.com/FPixelProject/fpixel-packages-registry/main/packages/villager-news/scripts/villager_news.lua",
+      "updated_at": "2026-12-25T12:30:00.000Z"
+    },
+    {
       "id": "fpixel-default-dark",
       "name": "FPixel Default Dark Pack",
       "type": "gameplay",
+      "scope": "world",
       "latest": "26.3.0",
       "target_version": "26.3",
       "description": "Bundled default dark-mode resource pack for Minecraft 26.3 GUIs, menus, and recipe book styling.",
