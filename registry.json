@@ -1,7 +1,20 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-20T22:49:14.841Z",
+  "updated_at": "2026-12-25T12:20:00.000Z",
   "packages": [
+    {
+      "id": "fpixel-launcher",
+      "name": "FPixel v3 Launcher",
+      "type": "core",
+      "latest": "1.0.0-canary.7",
+      "target_version": "26.3",
+      "description": "FPixel v3 desktop launcher with Stable/Beta/Canary update channels, automatic self-updater, and live OTA runtime syncing.",
+      "author": "FPixelProject",
+      "dependencies": [],
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases",
+      "updated_at": "2026-12-25T12:20:00.000Z"
+    },
     {
       "id": "fpixel-minecraft-base",
       "name": "FPixel Minecraft Base",
@@ -28,14 +41,44 @@
       "type": "loader",
       "latest": "0.1.0",
       "target_version": "26.3",
-      "description": "FPixel runtime loader and Lua mod patcher applied locally on top of the official Minecraft 26.3 base package.",
+      "description": "FPixel client runtime loader, dark-mode UI hooks, animated splash overlay, and native SDL3 controller support for Minecraft 26.3.",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-minecraft-base"
       ],
-      "sha256": "61cf6fc76975894dd45956c782ee589b7c27b7b06e2f8a8a8db1f149cac4d8e5",
-      "entrypoint": "loader/bootstrap.lua",
-      "updated_at": "2026-12-20T22:49:14.841Z"
+      "sha256": "9248574439fb145b246cc13136426e06abd032a8391e193bdc3f67a724e8d190",
+      "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
+      "updated_at": "2026-12-25T12:20:00.000Z"
+    },
+    {
+      "id": "fpixel-server-runtime",
+      "name": "FPixel Server Runtime",
+      "type": "core",
+      "latest": "0.1.0",
+      "target_version": "26.3",
+      "description": "FPixel v3 server Java agent for Velocity modern forwarding and Lua mod host integration on Minecraft 26.3.",
+      "author": "FPixelProject",
+      "dependencies": [
+        "fpixel-minecraft-base"
+      ],
+      "sha256": "ecb372fe1fcb4f6e14eb10ab408c6982bebe00553b6c97ca1689967c5ac7dfe2",
+      "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-server-runtime.jar",
+      "updated_at": "2026-12-25T12:20:00.000Z"
+    },
+    {
+      "id": "fpixel-default-dark",
+      "name": "FPixel Default Dark Pack",
+      "type": "gameplay",
+      "latest": "26.3.0",
+      "target_version": "26.3",
+      "description": "Bundled default dark-mode resource pack for Minecraft 26.3 GUIs, menus, and recipe book styling.",
+      "author": "FPixelProject",
+      "dependencies": [
+        "fpixel-minecraft-base"
+      ],
+      "sha256": "2c4b4880ba89551ae4ff4ded3d4c7f23a2ee586d91a94ed462c005c2b91e1db3",
+      "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/FPixel-Default-Dark-26.3.zip",
+      "updated_at": "2026-12-25T12:20:00.000Z"
     }
   ]
 }
