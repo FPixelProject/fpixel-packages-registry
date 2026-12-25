@@ -54,51 +54,51 @@
       "id": "fpixel-server-runtime",
       "name": "FPixel Server Runtime",
       "type": "core",
-      "latest": "0.2.0",
+      "latest": "0.2.1",
       "target_version": "26.3",
-      "description": "FPixel v3 server Java agent for Velocity modern forwarding and pure-ASM world package runtime on Minecraft 26.3.",
+      "description": "FPixel v3 server Java agent for Velocity modern forwarding and pure-ASM world package runtime on Minecraft 26.3 (with Villager News v1.1.1 spoken voice support).",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-minecraft-base"
       ],
-      "sha256": "af9e266e646b1589ab4a83c7686ba150a6630fe01e7ab1a4935421660c8a5145",
+      "sha256": "49e6f938f003b7e4f4a09f8702304a36dee06d11bc40bfc16384f12276fcce6b",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-server-runtime.jar",
-      "updated_at": "2026-12-25T13:40:00.000Z"
+      "updated_at": "2026-12-25T19:35:00.000Z"
     },
     {
       "id": "villager-news",
       "name": "Villager News",
       "type": "mod",
       "scope": "world",
-      "latest": "1.1.0",
+      "latest": "1.1.1",
       "target_version": "26.3",
-      "description": "Villager News v1.1 for FPixel v3 — voiced dialogue & subtitles for Villagers, Wandering Traders & Baby Villagers, expressive lip-sync animations, reputation & gossip system, The Mayor (Mayor Hat), Testificate Man (Testificate Helmet), Untouchable Villager, Wooly the Sheep, Villager News Handbook, and nose shearing.",
+      "description": "Villager News v1.1.1 for FPixel v3 — real spoken .ogg voices & subtitles for Villagers, Wandering Traders & Baby Villagers, expressive lip-sync animations, reputation & gossip system, Testificate Man (Testificate Helmet), Untouchable Villager, Wooly the Sheep, Villager News Handbook, and nose shearing.",
       "author": "jayverrijt",
       "author_url": "https://github.com/jayverrijt",
       "dependencies": [
         "fpixel-minecraft-base",
         "fpixel-package-loader"
       ],
-      "sha256": "6562fd577b0c7eec9562e1facedc644ba29cc36f77f86e223f5c4b6d15b21ed8",
+      "sha256": "83ce780b12276ea1dbe67cb24818fbef8bd876b7fed6cb77bd5deb5590911344",
       "entrypoint": "scripts/villager_news.lua",
       "download_url": "https://raw.githubusercontent.com/FPixelProject/fpixel-packages-registry/main/packages/villager-news/scripts/villager_news.lua",
-      "updated_at": "2026-12-25T13:35:00.000Z"
+      "updated_at": "2026-12-25T19:35:00.000Z"
     },
     {
       "id": "fpixel-default-dark",
       "name": "FPixel Default Dark Pack",
       "type": "gameplay",
       "scope": "world",
-      "latest": "26.3.0",
+      "latest": "26.3.1",
       "target_version": "26.3",
-      "description": "Bundled default dark-mode resource pack for Minecraft 26.3 GUIs, menus, and recipe book styling.",
+      "description": "Bundled default dark-mode resource pack for Minecraft 26.3 GUIs, menus, recipe book styling, and Villager News v1.1.1 spoken voice pack (145 .ogg clips).",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-minecraft-base"
       ],
-      "sha256": "2c4b4880ba89551ae4ff4ded3d4c7f23a2ee586d91a94ed462c005c2b91e1db3",
+      "sha256": "f20f891803fee015c691651a04af870017cac330d057583d61e1aae4185a2fdd",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/FPixel-Default-Dark-26.3.zip",
-      "updated_at": "2026-12-25T12:20:00.000Z"
+      "updated_at": "2026-12-25T19:35:00.000Z"
     }
   ]
 }

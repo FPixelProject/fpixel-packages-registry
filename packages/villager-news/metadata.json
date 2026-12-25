@@ -3,21 +3,22 @@
   "name": "Villager News",
   "type": "mod",
   "scope": "world",
-  "latest": "1.1.0",
+  "latest": "1.1.1",
   "versions": [
     "1.0.0",
-    "1.1.0"
+    "1.1.0",
+    "1.1.1"
   ],
   "target_version": "26.3",
-  "description": "Villager News v1.1 for FPixel v3 — voiced dialogue & subtitles for Villagers, Wandering Traders & Baby Villagers, expressive lip-sync animations, reputation & gossip system, The Mayor (Mayor Hat), Testificate Man (Testificate Helmet), Untouchable Villager, Wooly the Sheep, Villager News Handbook, and nose shearing.",
+  "description": "Villager News v1.1.1 for FPixel v3 — real spoken .ogg voices & subtitles for Villagers, Wandering Traders & Baby Villagers, expressive lip-sync animations, reputation & gossip system, Testificate Man (Testificate Helmet), Untouchable Villager, Wooly the Sheep, Villager News Handbook, and nose shearing.",
   "author": "jayverrijt",
   "author_url": "https://github.com/jayverrijt",
   "features": [
-    "Voiced dialogue & on-screen subtitles for Villagers, Wandering Traders, and Baby Villagers",
+    "145 real spoken .ogg voice clips with distinct character voices & on-screen subtitles",
     "Reactive lines for held items, placed blocks, nearby mobs, weather, trades, and curing",
     "Expressive head-look, mood particles, and syllable-paced lip-sync cadence",
     "Per-player reputation (-100..+100) and villager-to-villager gossip",
-    "The Mayor (Mayor Hat trade), Testificate Man (Testificate Helmet trade), Untouchable Villager, and Wooly the Sheep",
+    "Testificate Man (Testificate Helmet trade), Untouchable Villager, and Wooly the Sheep",
     "Villager News Handbook (/vn handbook) for per-player settings & controls",
     "Shear a villager's nose with Shears for a Villager Nose drop and shocked reaction"
   ],
@@ -25,8 +26,8 @@
     "fpixel-minecraft-base",
     "fpixel-package-loader"
   ],
-  "sha256": "6562fd577b0c7eec9562e1facedc644ba29cc36f77f86e223f5c4b6d15b21ed8",
+  "sha256": "83ce780b12276ea1dbe67cb24818fbef8bd876b7fed6cb77bd5deb5590911344",
   "entrypoint": "scripts/villager_news.lua",
   "download_url": "https://raw.githubusercontent.com/FPixelProject/fpixel-packages-registry/main/packages/villager-news/scripts/villager_news.lua",
-  "updated_at": "2026-12-25T13:35:00.000Z"
+  "updated_at": "2026-12-25T19:35:00.000Z"
 }

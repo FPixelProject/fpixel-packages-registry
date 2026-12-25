@@ -1,23 +1,22 @@
--- Villager News — FPixel v3 World Package (v1.1.0)
+-- Villager News — FPixel v3 World Package (v1.1.1)
 -- Full FPixel v3 Lua port of the Villager News Bedrock Addon (v1.1) for Minecraft 26.3
 -- Creator: jayverrijt (https://github.com/jayverrijt)
 --
 -- Features:
---   1. Voiced Dialogue & Reactions + On-Screen Subtitles (Villagers, Wandering Traders, Baby Villagers)
---   2. Expressive Animations & Lip Sync (mood profiles, syllable cadence, voice pitch cues)
+--   1. Real Spoken Voices (.ogg) & On-Screen Subtitles (Villagers, Wandering Traders, Baby Villagers)
+--   2. Expressive Animations & Lip Sync (mood profiles, syllable cadence, head-look)
 --   3. Reputation & Gossip System (-100..+100 standing, tiers, villager-to-villager gossip)
---   4. Special Characters & Items (The Mayor + Mayor Hat, Testificate Man + Testificate Helmet,
+--   4. Special Characters & Items (Testificate Man + Testificate Helmet,
 --      Untouchable Villager, Wooly the Sheep, Villager News Handbook, Shearing a Villager's Nose)
 
 local VillagerNews = {
   id = "villager-news",
   name = "Villager News",
-  version = "1.1.0",
+  version = "1.1.1",
   author = "jayverrijt",
   author_url = "https://github.com/jayverrijt",
   prefix = "[Villager News]",
   settings = {
-    enabled = true,
     subtitles = true,
     voices = true,
     lip_sync = true,
@@ -40,24 +39,6 @@ VillagerNews.anchors = {
 }
 
 VillagerNews.special_characters = {
-  mayor = {
-    id = "the_mayor",
-    tag = "fpixel_vn:mayor",
-    name = "The Mayor",
-    title = "Mayor of Villager News",
-    pitch = 0.78,
-    unique_trade = {
-      cost = { item = "emerald", count = 16 },
-      reward = { item = "golden_helmet", name = "Mayor Hat" },
-    },
-    lines = {
-      "By official decree of the Mayor, all villagers must now say 'Hrmm' twice before breakfast!",
-      "As Mayor, I promised lower emerald taxes. I didn't say I'd keep that promise!",
-      "Admiring my Mayor Hat? Sixteen emeralds and you too can look suspiciously important.",
-      "Do I see a citizen? Excellent. Please ignore the budget deficit.",
-      "Breaking decree: Mondays are cancelled. Wait... I can't cancel Mondays.",
-    },
-  },
   testificate = {
     id = "testificate_man",
     tag = "fpixel_vn:testificate",
@@ -185,13 +166,13 @@ VillagerNews.held_item_lines = {
   nose = {
     "Is... is that a VILLAGER NOSE?! You monster!",
     "Put that back! Do you know how hard those are to smell with?!",
-    "I'm calling The Mayor! You can't just carry noses around!",
+    "I'm calling Testificate Man! You can't just carry noses around!",
   },
 }
 
 VillagerNews.build_lines = {
   tnt = { "Do NOT place that here! I just finished sweeping!", "NOPE! I'm moving to another village!" },
-  emerald_block = { "A whole block of emerald?! Make them The Mayor!", "Pure luxury! Can I touch it?" },
+  emerald_block = { "A whole block of emerald?! Make them the village boss!", "Pure luxury! Can I touch it?" },
   bed = { "Ooh, a fresh bed! Is that mine? I call dibs!", "More beds means more naps! Great architecture." },
   door = { "Yes! A door! Zombies hate this one weird trick!", "Now that's what I call home security." },
   workstation = { "Ooh, a new job station! Time to double my prices!", "Employment rate just went up 100%!" },
@@ -247,7 +228,7 @@ VillagerNews.hurt_lines = {
 VillagerNews.nose_sheared_lines = {
   "MY NOSE! YOU JUST TOOK MY NOSE! AAAAAAAAH!",
   "SNIP?! Did you just—MY BEAUTIFUL SYMMETRICAL NOSE!",
-  "I can't smell anything! Guards! The Mayor! HELP!",
+  "I can't smell anything! Guards! Iron Golem! HELP!",
 }
 
 -- Separate Baby Villager dialogue pool
@@ -362,7 +343,6 @@ function VillagerNews.adjust_reputation(player_id, delta_key_or_num)
 end
 
 local function emit(ctx, speaker, mood, message, broadcast_all, player_name)
-  if not VillagerNews.settings.enabled then return end
   local profile = VillagerNews.moods[mood] or VillagerNews.moods.news
   local line = string.format("%s %s: %s", VillagerNews.prefix, speaker, message)
   if ctx and ctx.speak then
@@ -468,10 +448,7 @@ end
 
 function VillagerNews.on_command(ctx, sender, args)
   local sub = tostring((args and args[1]) or "help"):lower()
-  if sub == "toggle" then
-    VillagerNews.settings.enabled = not VillagerNews.settings.enabled
-    return string.format("%s Broadcasts %s.", VillagerNews.prefix, VillagerNews.settings.enabled and "ENABLED" or "DISABLED")
-  elseif sub == "subtitles" then
+  if sub == "subtitles" then
     VillagerNews.settings.subtitles = not VillagerNews.settings.subtitles
     return string.format("%s Subtitles %s.", VillagerNews.prefix, VillagerNews.settings.subtitles and "ON" or "OFF")
   elseif sub == "voices" then
@@ -514,7 +491,7 @@ function VillagerNews.on_command(ctx, sender, args)
     emit(ctx, "Villager #4", "news", "BREAKING NEWS! " .. msg, true)
     return "Breaking news broadcast!"
   end
-  return VillagerNews.prefix .. " Usage: /vn <handbook|reputation|subtitles|voices|lipsync|gossip|chat|frequency|spawn|breaking|toggle>"
+  return VillagerNews.prefix .. " Usage: /vn <handbook|reputation|subtitles|voices|lipsync|gossip|chat|frequency|spawn|breaking>"
 end
 
 return VillagerNews
