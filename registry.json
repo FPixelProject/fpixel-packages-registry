@@ -39,16 +39,16 @@
       "id": "fpixel-package-loader",
       "name": "FPixel Package Loader",
       "type": "loader",
-      "latest": "0.2.3",
+      "latest": "0.2.4",
       "target_version": "26.3",
       "description": "FPixel client runtime loader with dark-mode UI hooks, animated splash overlay, native SDL3 controller support, World Map (M), and shareable clickable Waypoints with custom hex colors & initials for Minecraft 26.3.",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-minecraft-base"
       ],
-      "sha256": "1542f79cc84d4bc34fb377f565f9b99c7a67a51263e7f2c6e480e925347969c5",
+      "sha256": "1e29543885659e9b27fa6a116911e15688fd4a1675b4a93216f407476b6a6d03",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2026-12-25T20:28:00.000Z"
+      "updated_at": "2026-12-25T20:33:00.000Z"
     },
     {
       "id": "fpixel-server-runtime",
