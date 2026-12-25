@@ -1,0 +1,17 @@
+{
+  "id": "villager-news",
+  "version": "1.1.0",
+  "type": "mod",
+  "scope": "world",
+  "target_version": "26.3",
+  "author": "jayverrijt",
+  "author_url": "https://github.com/jayverrijt",
+  "sha256": "6562fd577b0c7eec9562e1facedc644ba29cc36f77f86e223f5c4b6d15b21ed8",
+  "dependencies": [
+    "fpixel-minecraft-base",
+    "fpixel-package-loader"
+  ],
+  "entrypoint": "scripts/villager_news.lua",
+  "download_url": "https://raw.githubusercontent.com/FPixelProject/fpixel-packages-registry/main/packages/villager-news/scripts/villager_news.lua",
+  "published_at": "2026-12-25T13:35:00.000Z"
+}

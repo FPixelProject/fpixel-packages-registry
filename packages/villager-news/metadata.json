@@ -3,17 +3,30 @@
   "name": "Villager News",
   "type": "mod",
   "scope": "world",
-  "latest": "1.0.0",
+  "latest": "1.1.0",
+  "versions": [
+    "1.0.0",
+    "1.1.0"
+  ],
   "target_version": "26.3",
-  "description": "FPixel v3 Lua port of the Villager News Bedrock addon — featuring Villager #4, #9, #48, and #14 with breaking news broadcasts, weather reports, morning bulletins, villager reporter dialogue, and /villagernews commands.",
+  "description": "Villager News v1.1 for FPixel v3 — voiced dialogue & subtitles for Villagers, Wandering Traders & Baby Villagers, expressive lip-sync animations, reputation & gossip system, The Mayor (Mayor Hat), Testificate Man (Testificate Helmet), Untouchable Villager, Wooly the Sheep, Villager News Handbook, and nose shearing.",
   "author": "jayverrijt",
   "author_url": "https://github.com/jayverrijt",
+  "features": [
+    "Voiced dialogue & on-screen subtitles for Villagers, Wandering Traders, and Baby Villagers",
+    "Reactive lines for held items, placed blocks, nearby mobs, weather, trades, and curing",
+    "Expressive head-look, mood particles, and syllable-paced lip-sync cadence",
+    "Per-player reputation (-100..+100) and villager-to-villager gossip",
+    "The Mayor (Mayor Hat trade), Testificate Man (Testificate Helmet trade), Untouchable Villager, and Wooly the Sheep",
+    "Villager News Handbook (/vn handbook) for per-player settings & controls",
+    "Shear a villager's nose with Shears for a Villager Nose drop and shocked reaction"
+  ],
   "dependencies": [
     "fpixel-minecraft-base",
     "fpixel-package-loader"
   ],
-  "sha256": "eacbf57ffbc8d7c9c8a0d4d82ae4e9c302a1930c61938906d10ed7bb19c22d83",
+  "sha256": "6562fd577b0c7eec9562e1facedc644ba29cc36f77f86e223f5c4b6d15b21ed8",
   "entrypoint": "scripts/villager_news.lua",
   "download_url": "https://raw.githubusercontent.com/FPixelProject/fpixel-packages-registry/main/packages/villager-news/scripts/villager_news.lua",
-  "updated_at": "2026-12-25T12:30:00.000Z"
+  "updated_at": "2026-12-25T13:35:00.000Z"
 }

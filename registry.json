@@ -54,35 +54,35 @@
       "id": "fpixel-server-runtime",
       "name": "FPixel Server Runtime",
       "type": "core",
-      "latest": "0.1.0",
+      "latest": "0.2.0",
       "target_version": "26.3",
-      "description": "FPixel v3 server Java agent for Velocity modern forwarding and Lua mod host integration on Minecraft 26.3.",
+      "description": "FPixel v3 server Java agent for Velocity modern forwarding and pure-ASM world package runtime on Minecraft 26.3.",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-minecraft-base"
       ],
-      "sha256": "ecb372fe1fcb4f6e14eb10ab408c6982bebe00553b6c97ca1689967c5ac7dfe2",
+      "sha256": "af9e266e646b1589ab4a83c7686ba150a6630fe01e7ab1a4935421660c8a5145",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-server-runtime.jar",
-      "updated_at": "2026-12-25T12:20:00.000Z"
+      "updated_at": "2026-12-25T13:40:00.000Z"
     },
     {
       "id": "villager-news",
       "name": "Villager News",
       "type": "mod",
       "scope": "world",
-      "latest": "1.0.0",
+      "latest": "1.1.0",
       "target_version": "26.3",
-      "description": "FPixel v3 Lua port of the Villager News Bedrock addon — featuring Villager #4, #9, #48, and #14 with breaking news broadcasts, weather reports, morning bulletins, villager reporter dialogue, and /villagernews commands.",
+      "description": "Villager News v1.1 for FPixel v3 — voiced dialogue & subtitles for Villagers, Wandering Traders & Baby Villagers, expressive lip-sync animations, reputation & gossip system, The Mayor (Mayor Hat), Testificate Man (Testificate Helmet), Untouchable Villager, Wooly the Sheep, Villager News Handbook, and nose shearing.",
       "author": "jayverrijt",
       "author_url": "https://github.com/jayverrijt",
       "dependencies": [
         "fpixel-minecraft-base",
         "fpixel-package-loader"
       ],
-      "sha256": "eacbf57ffbc8d7c9c8a0d4d82ae4e9c302a1930c61938906d10ed7bb19c22d83",
+      "sha256": "6562fd577b0c7eec9562e1facedc644ba29cc36f77f86e223f5c4b6d15b21ed8",
       "entrypoint": "scripts/villager_news.lua",
       "download_url": "https://raw.githubusercontent.com/FPixelProject/fpixel-packages-registry/main/packages/villager-news/scripts/villager_news.lua",
-      "updated_at": "2026-12-25T12:30:00.000Z"
+      "updated_at": "2026-12-25T13:35:00.000Z"
     },
     {
       "id": "fpixel-default-dark",
