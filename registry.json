@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-25T12:30:00.000Z",
+  "updated_at": "2026-12-30T23:05:00.000Z",
   "packages": [
     {
       "id": "fpixel-launcher",
       "name": "FPixel v3 Launcher",
       "type": "core",
-      "latest": "1.0.0-canary.7",
+      "latest": "1.0.0-canary.8",
       "target_version": "26.3",
-      "description": "FPixel v3 desktop launcher with Stable/Beta/Canary update channels, automatic self-updater, and live OTA runtime syncing.",
+      "description": "FPixel v3 desktop launcher with bundled JRE 25, Stable/Beta/Canary update channels, automatic self-updater, and live OTA runtime syncing.",
       "author": "FPixelProject",
       "dependencies": [],
       "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases",
-      "updated_at": "2026-12-25T12:20:00.000Z"
+      "updated_at": "2026-12-25T20:00:00.000Z"
     },
     {
       "id": "fpixel-minecraft-base",
@@ -39,66 +39,47 @@
       "id": "fpixel-package-loader",
       "name": "FPixel Package Loader",
       "type": "loader",
-      "latest": "0.2.6",
+      "latest": "0.3.0",
       "target_version": "26.3",
-      "description": "FPixel client runtime loader with dark-mode UI hooks, animated splash overlay, native SDL3 controller support, smooth Xaero-style World Map (M), and clickable Waypoints with custom hex colors & initials for Minecraft 26.3.",
+      "description": "FPixel client runtime loader with dark-mode UI hooks, animated splash overlay, native SDL3 controller support, fullscreen Xaero-style biome World Map (M), and clickable Waypoints with custom hex colors & initials for Minecraft 26.3.",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-minecraft-base"
       ],
-      "sha256": "3180fcbe8bdccc886239e1b16fa2e78b5136d7bcbadca4eb805c2a3c726adf47",
+      "sha256": "31ef3bdd9d148859accf0898e8b92ec3e5858930e9b1cbf53bdaeecb6edfb06a",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2026-12-25T20:38:00.000Z"
+      "updated_at": "2026-12-30T23:05:00.000Z"
     },
     {
       "id": "fpixel-server-runtime",
       "name": "FPixel Server Runtime",
       "type": "core",
-      "latest": "0.2.1",
+      "latest": "0.3.0",
       "target_version": "26.3",
-      "description": "FPixel v3 server Java agent for Velocity modern forwarding and pure-ASM world package runtime on Minecraft 26.3 (with Villager News v1.1.1 spoken voice support).",
+      "description": "Lean FPixel v3 server Java agent for Velocity modern forwarding and generic Lua package host discovery on Minecraft 26.3.",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-minecraft-base"
       ],
-      "sha256": "49e6f938f003b7e4f4a09f8702304a36dee06d11bc40bfc16384f12276fcce6b",
+      "sha256": "e3ac83015809f8b9666ba5553b88988f1606dd9af66756da7be9d635968b57b5",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-server-runtime.jar",
-      "updated_at": "2026-12-25T19:35:00.000Z"
-    },
-    {
-      "id": "villager-news",
-      "name": "Villager News",
-      "type": "mod",
-      "scope": "world",
-      "latest": "1.1.1",
-      "target_version": "26.3",
-      "description": "Villager News v1.1.1 for FPixel v3 — real spoken .ogg voices & subtitles for Villagers, Wandering Traders & Baby Villagers, expressive lip-sync animations, reputation & gossip system, Testificate Man (Testificate Helmet), Untouchable Villager, Wooly the Sheep, Villager News Handbook, and nose shearing.",
-      "author": "jayverrijt",
-      "author_url": "https://github.com/jayverrijt",
-      "dependencies": [
-        "fpixel-minecraft-base",
-        "fpixel-package-loader"
-      ],
-      "sha256": "83ce780b12276ea1dbe67cb24818fbef8bd876b7fed6cb77bd5deb5590911344",
-      "entrypoint": "scripts/villager_news.lua",
-      "download_url": "https://raw.githubusercontent.com/FPixelProject/fpixel-packages-registry/main/packages/villager-news/scripts/villager_news.lua",
-      "updated_at": "2026-12-25T19:35:00.000Z"
+      "updated_at": "2026-12-30T23:05:00.000Z"
     },
     {
       "id": "fpixel-default-dark",
       "name": "FPixel Default Dark Pack",
       "type": "gameplay",
       "scope": "world",
-      "latest": "26.3.1",
+      "latest": "26.3.2",
       "target_version": "26.3",
-      "description": "Bundled default dark-mode resource pack for Minecraft 26.3 GUIs, menus, recipe book styling, and Villager News v1.1.1 spoken voice pack (145 .ogg clips).",
+      "description": "Bundled default dark-mode resource pack for Minecraft 26.3 GUIs, menus, and recipe book styling.",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-minecraft-base"
       ],
-      "sha256": "f20f891803fee015c691651a04af870017cac330d057583d61e1aae4185a2fdd",
+      "sha256": "2c300b4d4db6ff48a5811fe7e9a6872f9fe36807e35249cd95953ccd896056b8",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/FPixel-Default-Dark-26.3.zip",
-      "updated_at": "2026-12-25T19:35:00.000Z"
+      "updated_at": "2026-12-30T23:05:00.000Z"
     }
   ]
 }
