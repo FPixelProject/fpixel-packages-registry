@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2027-01-01T16:33:00.000Z",
+  "updated_at": "2027-01-01T18:02:00.000Z",
   "packages": [
     {
       "id": "fpixel-launcher",
@@ -39,16 +39,16 @@
       "id": "fpixel-package-loader",
       "name": "FPixel Package Loader",
       "type": "loader",
-      "latest": "0.4.3",
+      "latest": "0.4.4",
       "target_version": "26.3",
       "description": "FPixel client runtime loader with built-in fpixel-minimap (circle HUD minimap + waypoints), fpixel-zoom (Z + scroll / controller DPAD-LEFT), double-flick-forward controller sprint, B hold crouch + R3 toggle crouch, native procedural Mob Animations, dark-mode UI hooks, animated splash overlay, pixel-sharp World Map (M / Back), and clickable Waypoints for Minecraft 26.3.",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-minecraft-base"
       ],
-      "sha256": "57b6d5d6fd28e9879628190792fd01bce53ccbe843034f9725e26e0ea445aee0",
+      "sha256": "00661c50975ed6d49fbabb6f56af289188a062577f6d0a690ab41975a4b0d288",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2027-01-01T16:33:00.000Z"
+      "updated_at": "2027-01-01T18:02:00.000Z"
     },
     {
       "id": "fpixel-server-runtime",
@@ -70,16 +70,16 @@
       "name": "FPixel Default Dark Pack",
       "type": "gameplay",
       "scope": "world",
-      "latest": "26.3.3",
+      "latest": "26.3.4",
       "target_version": "26.3",
-      "description": "Bundled default dark-mode resource pack for Minecraft 26.3 GUIs, menus, recipe book styling, and trimmed bushy leaves for clear tree log visibility.",
+      "description": "Bundled default dark-mode resource pack for Minecraft 26.3 GUIs, menus, recipe book styling, trimmed bushy leaves, and bright ice-cyan furnace progress sprites.",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-minecraft-base"
       ],
-      "sha256": "303a3b6729c5e6aa10ea29cb44b8f2d0e8b895260751c7c5b81c35fe3a74569d",
+      "sha256": "eacf32af404b39b37a72f8001392ac0c56c34cbecce9de0624b3e26611cec0f8",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/FPixel-Default-Dark-26.3.zip",
-      "updated_at": "2027-01-01T15:07:00.000Z"
+      "updated_at": "2027-01-01T18:02:00.000Z"
     },
     {
       "id": "fpixel-minimap",
@@ -93,9 +93,9 @@
       "dependencies": [
         "fpixel-package-loader"
       ],
-      "sha256": "57b6d5d6fd28e9879628190792fd01bce53ccbe843034f9725e26e0ea445aee0",
+      "sha256": "00661c50975ed6d49fbabb6f56af289188a062577f6d0a690ab41975a4b0d288",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2027-01-01T16:33:00.000Z"
+      "updated_at": "2027-01-01T18:02:00.000Z"
     },
     {
       "id": "fpixel-zoom",
@@ -109,9 +109,9 @@
       "dependencies": [
         "fpixel-package-loader"
       ],
-      "sha256": "57b6d5d6fd28e9879628190792fd01bce53ccbe843034f9725e26e0ea445aee0",
+      "sha256": "00661c50975ed6d49fbabb6f56af289188a062577f6d0a690ab41975a4b0d288",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2027-01-01T16:33:00.000Z"
+      "updated_at": "2027-01-01T18:02:00.000Z"
     }
   ]
 }
