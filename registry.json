@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2027-01-01T18:02:00.000Z",
+  "updated_at": "2027-01-01T18:05:00.000Z",
   "packages": [
     {
       "id": "fpixel-launcher",
       "name": "FPixel v3 Launcher",
       "type": "core",
-      "latest": "1.0.0-canary.8",
+      "latest": "1.0.0-canary.9",
       "target_version": "26.3",
       "description": "FPixel v3 desktop launcher with bundled JRE 25, Stable/Beta/Canary update channels, automatic self-updater, and live OTA runtime syncing.",
       "author": "FPixelProject",
@@ -39,16 +39,16 @@
       "id": "fpixel-package-loader",
       "name": "FPixel Package Loader",
       "type": "loader",
-      "latest": "0.4.4",
+      "latest": "0.4.5",
       "target_version": "26.3",
-      "description": "FPixel client runtime loader with built-in fpixel-minimap (circle HUD minimap + waypoints), fpixel-zoom (Z + scroll / controller DPAD-LEFT), double-flick-forward controller sprint, B hold crouch + R3 toggle crouch, native procedural Mob Animations, dark-mode UI hooks, animated splash overlay, pixel-sharp World Map (M / Back), and clickable Waypoints for Minecraft 26.3.",
+      "description": "FPixel client runtime loader with built-in fpixel-world-map & fpixel-waypoints, optional installable fpixel-minimap, built-in fpixel-zoom, double-flick-forward controller sprint, B hold + R3 toggle crouch, virtual controller cursor, native Mob Animations, dark-mode UI hooks, and animated splash overlay for Minecraft 26.3.",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-minecraft-base"
       ],
-      "sha256": "00661c50975ed6d49fbabb6f56af289188a062577f6d0a690ab41975a4b0d288",
+      "sha256": "0d416c037601aa53acb6e11dc84605d29652962951d5c77ed7a23b03d10ed665",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2027-01-01T18:02:00.000Z"
+      "updated_at": "2027-01-01T18:05:00.000Z"
     },
     {
       "id": "fpixel-server-runtime",
@@ -79,29 +79,45 @@
       ],
       "sha256": "eacf32af404b39b37a72f8001392ac0c56c34cbecce9de0624b3e26611cec0f8",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/FPixel-Default-Dark-26.3.zip",
-      "updated_at": "2027-01-01T18:02:00.000Z"
+      "updated_at": "2027-01-01T18:05:00.000Z"
     },
     {
-      "id": "fpixel-minimap",
-      "name": "FPixel Minimap",
+      "id": "fpixel-world-map",
+      "name": "FPixel World Map",
       "type": "core",
-      "scope": "runtime",
+      "scope": "client",
       "latest": "1.0.0",
       "target_version": "26.3",
-      "description": "Circular top-left HUD minimap reusing the FPixel World Map terrain cache with cardinal markers, live directional player arrow, clamped/in-circle waypoint initials badges, coordinate readout, and a toggle button inside the World Map (M).",
+      "description": "Fullscreen pixel-sharp GPU region-tiled Xaero-style World Map (M / controller Back) with biome colors, transparent water, live rotating compass, device-aware keycap bar, auto-fit zoom dropdown, and clickable Waypoints.",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-package-loader"
       ],
-      "sha256": "00661c50975ed6d49fbabb6f56af289188a062577f6d0a690ab41975a4b0d288",
+      "sha256": "0d416c037601aa53acb6e11dc84605d29652962951d5c77ed7a23b03d10ed665",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2027-01-01T18:02:00.000Z"
+      "updated_at": "2027-01-01T18:05:00.000Z"
+    },
+    {
+      "id": "fpixel-minimap",
+      "name": "FPixel Minimap",
+      "type": "mod",
+      "scope": "client",
+      "latest": "1.0.0",
+      "target_version": "26.3",
+      "description": "Optional circular top-left HUD minimap (depends on fpixel-world-map) with cardinal markers, live directional player arrow, clamped/in-circle waypoint initials badges, and coordinate readout. Off by default; install here to enable live in-game.",
+      "author": "FPixelProject",
+      "dependencies": [
+        "fpixel-world-map"
+      ],
+      "sha256": "0d416c037601aa53acb6e11dc84605d29652962951d5c77ed7a23b03d10ed665",
+      "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
+      "updated_at": "2027-01-01T18:05:00.000Z"
     },
     {
       "id": "fpixel-zoom",
       "name": "FPixel Zoom",
       "type": "core",
-      "scope": "runtime",
+      "scope": "client",
       "latest": "1.0.1",
       "target_version": "26.3",
       "description": "Built-in FPixel Core optical zoom: hold Z on keyboard (scroll wheel to fine-tune zoom between 1.8x and 10x) or press DPAD-LEFT (Arrow Left) on controller to toggle, with smooth exponential FOV interpolation and proportional look sensitivity scaling.",
@@ -109,9 +125,9 @@
       "dependencies": [
         "fpixel-package-loader"
       ],
-      "sha256": "00661c50975ed6d49fbabb6f56af289188a062577f6d0a690ab41975a4b0d288",
+      "sha256": "0d416c037601aa53acb6e11dc84605d29652962951d5c77ed7a23b03d10ed665",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2027-01-01T18:02:00.000Z"
+      "updated_at": "2027-01-01T18:05:00.000Z"
     }
   ]
 }
