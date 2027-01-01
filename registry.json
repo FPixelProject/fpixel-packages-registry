@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2027-01-01T14:18:00.000Z",
+  "updated_at": "2027-01-01T14:25:00.000Z",
   "packages": [
     {
       "id": "fpixel-launcher",
@@ -39,16 +39,16 @@
       "id": "fpixel-package-loader",
       "name": "FPixel Package Loader",
       "type": "loader",
-      "latest": "0.3.4",
+      "latest": "0.3.5",
       "target_version": "26.3",
-      "description": "FPixel client runtime loader with dark-mode UI hooks, animated splash overlay, native SDL3 controller support, pixel-sharp GPU region-tiled Xaero-style World Map (M) with auto-fit zoom & clickable scale dropdown, clean water/canopy shading, live rotating compass, device-aware keycap bar, and clickable Waypoints for Minecraft 26.3.",
+      "description": "FPixel client runtime loader with dark-mode UI hooks (incl. live Furnace/Blast Furnace/Smoker flame & smelting progress), animated splash overlay, native SDL3 controller support, pixel-sharp GPU region-tiled Xaero-style World Map (M), and clickable Waypoints for Minecraft 26.3.",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-minecraft-base"
       ],
-      "sha256": "9f203a05eb13a579a44146ae15eb8e9bfe42db380a90d0cd15c7fec11ac404c0",
+      "sha256": "c6e5d18625c1c59173b443762ce30ed7201e3200128041e4e20c9066f31341d6",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2027-01-01T14:18:00.000Z"
+      "updated_at": "2027-01-01T14:25:00.000Z"
     },
     {
       "id": "fpixel-server-runtime",
