@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2027-01-01T15:29:00.000Z",
+  "updated_at": "2027-01-01T16:26:00.000Z",
   "packages": [
     {
       "id": "fpixel-launcher",
@@ -39,16 +39,16 @@
       "id": "fpixel-package-loader",
       "name": "FPixel Package Loader",
       "type": "loader",
-      "latest": "0.4.0",
+      "latest": "0.4.1",
       "target_version": "26.3",
-      "description": "FPixel client runtime loader with built-in fpixel-minimap (circle HUD minimap + waypoints), fpixel-zoom (Z + scroll / controller R3), native procedural Mob Animations, dark-mode UI hooks, animated splash overlay, native SDL3 controller support, pixel-sharp World Map (M), and clickable Waypoints for Minecraft 26.3.",
+      "description": "FPixel client runtime loader with built-in fpixel-minimap (circle HUD minimap + waypoints), fpixel-zoom (Z + scroll / controller DPAD-LEFT), double-flick-forward controller sprint, native procedural Mob Animations, dark-mode UI hooks, animated splash overlay, pixel-sharp World Map (M / Back), and clickable Waypoints for Minecraft 26.3.",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-minecraft-base"
       ],
-      "sha256": "0e49a6f62b53eb93c463aba882fd781dc5bdbcf31428588f7ca5eda2ecb12ddc",
+      "sha256": "1b20787ee4945125b3e9f1f1ba93f34a36db23126cc11af7ac4813bdb9a7d998",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2027-01-01T15:29:00.000Z"
+      "updated_at": "2027-01-01T16:26:00.000Z"
     },
     {
       "id": "fpixel-server-runtime",
@@ -93,25 +93,25 @@
       "dependencies": [
         "fpixel-package-loader"
       ],
-      "sha256": "0e49a6f62b53eb93c463aba882fd781dc5bdbcf31428588f7ca5eda2ecb12ddc",
+      "sha256": "1b20787ee4945125b3e9f1f1ba93f34a36db23126cc11af7ac4813bdb9a7d998",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2027-01-01T15:29:00.000Z"
+      "updated_at": "2027-01-01T16:26:00.000Z"
     },
     {
       "id": "fpixel-zoom",
       "name": "FPixel Zoom",
       "type": "core",
       "scope": "runtime",
-      "latest": "1.0.0",
+      "latest": "1.0.1",
       "target_version": "26.3",
-      "description": "Built-in FPixel Core optical zoom: hold Z on keyboard (scroll wheel to fine-tune zoom between 1.8x and 10x) or press R3 (Right Stick Click) on controller to toggle, with smooth exponential FOV interpolation and proportional look sensitivity scaling.",
+      "description": "Built-in FPixel Core optical zoom: hold Z on keyboard (scroll wheel to fine-tune zoom between 1.8x and 10x) or press DPAD-LEFT (Arrow Left) on controller to toggle, with smooth exponential FOV interpolation and proportional look sensitivity scaling.",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-package-loader"
       ],
-      "sha256": "0e49a6f62b53eb93c463aba882fd781dc5bdbcf31428588f7ca5eda2ecb12ddc",
+      "sha256": "1b20787ee4945125b3e9f1f1ba93f34a36db23126cc11af7ac4813bdb9a7d998",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2027-01-01T15:29:00.000Z"
+      "updated_at": "2027-01-01T16:26:00.000Z"
     }
   ]
 }
