@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2027-01-01T18:05:00.000Z",
+  "updated_at": "2027-01-01T18:17:00.000Z",
   "packages": [
     {
       "id": "fpixel-launcher",
@@ -39,16 +39,16 @@
       "id": "fpixel-package-loader",
       "name": "FPixel Package Loader",
       "type": "loader",
-      "latest": "0.4.5",
+      "latest": "0.4.6",
       "target_version": "26.3",
       "description": "FPixel client runtime loader with built-in fpixel-world-map & fpixel-waypoints, optional installable fpixel-minimap, built-in fpixel-zoom, double-flick-forward controller sprint, B hold + R3 toggle crouch, virtual controller cursor, native Mob Animations, dark-mode UI hooks, and animated splash overlay for Minecraft 26.3.",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-minecraft-base"
       ],
-      "sha256": "0d416c037601aa53acb6e11dc84605d29652962951d5c77ed7a23b03d10ed665",
+      "sha256": "9b165a8759ce364acb8278a81ada937ee910a148583090d522a1be70e2c90d0c",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2027-01-01T18:05:00.000Z"
+      "updated_at": "2027-01-01T18:17:00.000Z"
     },
     {
       "id": "fpixel-server-runtime",
@@ -79,7 +79,7 @@
       ],
       "sha256": "eacf32af404b39b37a72f8001392ac0c56c34cbecce9de0624b3e26611cec0f8",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/FPixel-Default-Dark-26.3.zip",
-      "updated_at": "2027-01-01T18:05:00.000Z"
+      "updated_at": "2027-01-01T18:17:00.000Z"
     },
     {
       "id": "fpixel-world-map",
@@ -93,9 +93,9 @@
       "dependencies": [
         "fpixel-package-loader"
       ],
-      "sha256": "0d416c037601aa53acb6e11dc84605d29652962951d5c77ed7a23b03d10ed665",
+      "sha256": "9b165a8759ce364acb8278a81ada937ee910a148583090d522a1be70e2c90d0c",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2027-01-01T18:05:00.000Z"
+      "updated_at": "2027-01-01T18:17:00.000Z"
     },
     {
       "id": "fpixel-minimap",
@@ -109,9 +109,9 @@
       "dependencies": [
         "fpixel-world-map"
       ],
-      "sha256": "0d416c037601aa53acb6e11dc84605d29652962951d5c77ed7a23b03d10ed665",
+      "sha256": "9b165a8759ce364acb8278a81ada937ee910a148583090d522a1be70e2c90d0c",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2027-01-01T18:05:00.000Z"
+      "updated_at": "2027-01-01T18:17:00.000Z"
     },
     {
       "id": "fpixel-zoom",
@@ -125,9 +125,9 @@
       "dependencies": [
         "fpixel-package-loader"
       ],
-      "sha256": "0d416c037601aa53acb6e11dc84605d29652962951d5c77ed7a23b03d10ed665",
+      "sha256": "9b165a8759ce364acb8278a81ada937ee910a148583090d522a1be70e2c90d0c",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2027-01-01T18:05:00.000Z"
+      "updated_at": "2027-01-01T18:17:00.000Z"
     }
   ]
 }
