@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2027-01-01T14:25:00.000Z",
+  "updated_at": "2027-01-01T15:07:00.000Z",
   "packages": [
     {
       "id": "fpixel-launcher",
@@ -39,16 +39,16 @@
       "id": "fpixel-package-loader",
       "name": "FPixel Package Loader",
       "type": "loader",
-      "latest": "0.3.5",
+      "latest": "0.3.6",
       "target_version": "26.3",
-      "description": "FPixel client runtime loader with dark-mode UI hooks (incl. live Furnace/Blast Furnace/Smoker flame & smelting progress), animated splash overlay, native SDL3 controller support, pixel-sharp GPU region-tiled Xaero-style World Map (M), and clickable Waypoints for Minecraft 26.3.",
+      "description": "FPixel client runtime loader with native procedural Mob Animations (Fresh-Animations-style), dark-mode UI hooks (incl. live Furnace flame & progress), animated splash overlay, native SDL3 controller support, pixel-sharp GPU region-tiled World Map (M), and clickable Waypoints for Minecraft 26.3.",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-minecraft-base"
       ],
-      "sha256": "c6e5d18625c1c59173b443762ce30ed7201e3200128041e4e20c9066f31341d6",
+      "sha256": "5f4469fb07353082d0687a0b0fb793bd61735b8765b5a127fb46920153ef3285",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/fpixel-package-loader.jar",
-      "updated_at": "2027-01-01T14:25:00.000Z"
+      "updated_at": "2027-01-01T15:07:00.000Z"
     },
     {
       "id": "fpixel-server-runtime",
@@ -70,16 +70,16 @@
       "name": "FPixel Default Dark Pack",
       "type": "gameplay",
       "scope": "world",
-      "latest": "26.3.2",
+      "latest": "26.3.3",
       "target_version": "26.3",
-      "description": "Bundled default dark-mode resource pack for Minecraft 26.3 GUIs, menus, and recipe book styling.",
+      "description": "Bundled default dark-mode resource pack for Minecraft 26.3 GUIs, menus, recipe book styling, and trimmed bushy leaves for clear tree log visibility.",
       "author": "FPixelProject",
       "dependencies": [
         "fpixel-minecraft-base"
       ],
-      "sha256": "2c300b4d4db6ff48a5811fe7e9a6872f9fe36807e35249cd95953ccd896056b8",
+      "sha256": "303a3b6729c5e6aa10ea29cb44b8f2d0e8b895260751c7c5b81c35fe3a74569d",
       "download_url": "https://github.com/FPixelProject/fpixel-launcher/releases/download/runtime-canary/FPixel-Default-Dark-26.3.zip",
-      "updated_at": "2026-12-30T23:05:00.000Z"
+      "updated_at": "2027-01-01T15:07:00.000Z"
     }
   ]
 }
